@@ -1,0 +1,90 @@
+/* macOS Light Mode Aesthetic for Omarchy Finder */
+
+window {
+    background-color: transparent;
+}
+
+window.background {
+    background-color: #FAFAFA;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+headerbar {
+    background-color: rgba(245, 245, 245, 0.85);
+    border-bottom: 1px solid #E0E0E0;
+}
+
+headerbar entry {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    color: #333333;
+}
+
+headerbar entry:focus {
+    border-color: #2E9AFE;
+    box-shadow: 0 0 0 2px rgba(46, 154, 254, 0.3);
+}
+
+.macos-sidebar {
+    background-color: rgba(245, 245, 245, 0.7);
+    border-right: 1px solid #E0E0E0;
+}
+
+.macos-sidebar label {
+    color: #333333;
+}
+
+.navigation-sidebar row {
+    border-radius: 6px;
+    padding: 6px;
+    margin: 2px 8px;
+}
+
+.navigation-sidebar row:selected {
+    background-color: #2E9AFE;
+}
+
+.navigation-sidebar row:selected label,
+.navigation-sidebar row:selected image {
+    color: #FFFFFF;
+}
+
+.navigation-sidebar row:hover {
+    background-color: rgba(46, 154, 254, 0.1);
+}
+
+button {
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: rgba(46, 154, 254, 0.1);
+}
+
+button:checked {
+    background-color: #2E9AFE;
+    color: white;
+}
+
+.linked button:checked {
+    background-color: #2E9AFE;
+    color: white;
+}
+
+.gallery-tile {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+}
+
+.gallery-tile:hover {
+    background-color: #F5FAFF;
+    border-color: #2E9AFE;
+}
+
+.gallery-tile:selected {
+    background-color: #F5FAFF;
+    border: 2px solid #2E9AFE;
+}

@@ -10,6 +10,7 @@ class OmarchyFinderWindow(Gtk.ApplicationWindow):
         super().__init__(*args, **kwargs)
         self.set_title("Omarchy-Finder")
         self.set_default_size(1024, 768)
+        self.add_css_class("background")
 
         self.setup_headerbar()
         self.setup_ui()
@@ -76,6 +77,7 @@ class OmarchyFinderWindow(Gtk.ApplicationWindow):
 
     def setup_sidebar(self):
         sidebar_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=10)
+        sidebar_box.add_css_class("macos-sidebar")
         sidebar_box.set_margin_start(10)
         sidebar_box.set_margin_end(10)
         sidebar_box.set_margin_top(10)
