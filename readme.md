@@ -38,3 +38,12 @@
 Die Roadmap ist nun vollständig auf Ihre Wünsche zugeschnitten. Wenn Sie einverstanden sind, können wir mit der Detailplanung für **Phase 1** beginnen – zum Beispiel die genaue Ordnerstruktur des Projekts festlegen und ein erstes Code-Gerüst für das Galerie-Fenster erstellen.
 
 Soll ich Ihnen einen konkreten Aufbau des Python-Codes für das Grundfenster mit Galerie-Ansicht skizzieren?
+
+---
+
+### 🎨 Design Mockups (Stitch)
+Die UI-Mockups und das Frontend-Design für den Omarchy-Finder werden in einem Stitch-Projekt verwaltet.
+
+**Stitch Project ID:** `12177506582783201409`
+
+Nutze diese Project ID, um über das Stitch MCP auf die generierten Ansichten (Galerie, Liste, Einstellungen) zuzugreifen.
