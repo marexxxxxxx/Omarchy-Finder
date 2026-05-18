@@ -5,41 +5,105 @@ window {
 }
 
 window.background {
-    background-color: #FAFAFA;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background-color: #FFFFFF;
 }
 
+/* Headerbar */
 headerbar {
-    background-color: rgba(245, 245, 245, 0.85);
-    border-bottom: 1px solid #E0E0E0;
+    background-color: #F8F9FA;
+    border-bottom: 1px solid #E5E5E5;
+    min-height: 52px;
+    padding: 0 16px;
 }
 
-headerbar entry {
+/* Headerbar Window Controls (macOS style) */
+.mac-btn {
+    border-radius: 50%;
+    min-width: 12px;
+    min-height: 12px;
+    padding: 8px;
+    margin: 0 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+.mac-btn-close { background-color: #FF5F56; }
+.mac-btn-min { background-color: #FFBD2E; }
+.mac-btn-max { background-color: #27C93F; }
+
+.mac-btn-close:hover { background-color: #E0443E; }
+.mac-btn-min:hover { background-color: #DEA127; }
+.mac-btn-max:hover { background-color: #1AAB29; }
+
+/* Breadcrumbs */
+.breadcrumbs {
+    font-size: 13px;
+    color: #555555;
+    margin-left: 16px;
+}
+.breadcrumbs image {
+    color: #999999;
+}
+
+/* Search Bar */
+.search-entry {
     background-color: #FFFFFF;
     border: 1px solid #E0E0E0;
     border-radius: 6px;
     color: #333333;
+    min-height: 28px;
+    font-size: 13px;
 }
-
-headerbar entry:focus {
+.search-entry:focus {
     border-color: #2E9AFE;
-    box-shadow: 0 0 0 2px rgba(46, 154, 254, 0.3);
+    box-shadow: 0 0 0 2px rgba(46, 154, 254, 0.2);
 }
 
+/* Sidebar */
 .macos-sidebar {
-    background-color: rgba(245, 245, 245, 0.7);
-    border-right: 1px solid #E0E0E0;
+    background-color: #F0F4F8; /* Light blueish gray from mockup */
+    border-right: 1px solid #E5E5E5;
 }
 
-.macos-sidebar label {
-    color: #333333;
+.sidebar-title {
+    color: #2E9AFE;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 12px;
+    margin-top: 16px;
+}
+
+.sidebar-subtitle {
+    color: #888888;
+    font-size: 10px;
+    margin-left: 12px;
+    margin-bottom: 16px;
+}
+
+.sidebar-section-title {
+    color: #888888;
+    font-size: 11px;
+    font-weight: bold;
+    margin-left: 12px;
+    margin-top: 16px;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.navigation-sidebar {
+    background-color: transparent;
 }
 
 .navigation-sidebar row {
     border-radius: 6px;
-    padding: 6px;
-    margin: 2px 8px;
+    padding: 6px 12px;
+    margin: 2px 12px;
+    color: #444444;
+    font-size: 13px;
+}
+
+.navigation-sidebar row image {
+    color: #666666;
+    margin-right: 8px;
 }
 
 .navigation-sidebar row:selected {
@@ -55,36 +119,141 @@ headerbar entry:focus {
     background-color: rgba(46, 154, 254, 0.1);
 }
 
-button {
-    border-radius: 6px;
+/* Storage Bar in Sidebar */
+.storage-bar-bg {
+    background-color: #E0E0E0;
+    border-radius: 2px;
+    min-height: 4px;
+    margin-top: 4px;
+}
+.storage-bar-fill {
+    background-color: #A0A0A0;
+    border-radius: 2px;
+    min-height: 4px;
 }
 
-button:hover {
-    background-color: rgba(46, 154, 254, 0.1);
+/* Tags in Sidebar */
+.tag-dot {
+    border-radius: 50%;
+    min-width: 10px;
+    min-height: 10px;
+    margin-right: 8px;
+}
+.tag-red { background-color: #FF3B30; }
+.tag-blue { background-color: #007AFF; }
+.tag-green { background-color: #34C759; }
+.tag-yellow { background-color: #FFCC00; }
+
+/* Statusbar */
+.statusbar {
+    background-color: #F8F9FA;
+    border-top: 1px solid #E5E5E5;
+    padding: 4px 16px;
+    color: #777777;
+    font-size: 11px;
 }
 
-button:checked {
-    background-color: #2E9AFE;
-    color: white;
-}
-
-.linked button:checked {
-    background-color: #2E9AFE;
-    color: white;
-}
-
-.gallery-tile {
+/* Gallery Grid */
+.gallery-grid {
     background-color: #FFFFFF;
-    border: 1px solid #E0E0E0;
+}
+
+/* Gallery Card */
+.gallery-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
     border-radius: 8px;
+    padding: 8px;
+    margin: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
 }
 
-.gallery-tile:hover {
-    background-color: #F5FAFF;
-    border-color: #2E9AFE;
+.gallery-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.gallery-tile:selected {
-    background-color: #F5FAFF;
+.gallery-card-selected {
     border: 2px solid #2E9AFE;
+    box-shadow: 0 0 0 2px rgba(46, 154, 254, 0.2);
+}
+
+.gallery-card-top-border {
+    border-top: 3px solid;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.border-blue { border-top-color: #2E9AFE; }
+.border-yellow { border-top-color: #FFCC00; }
+.border-red { border-top-color: #FF3B30; }
+.border-green { border-top-color: #34C759; }
+
+.gallery-label {
+    font-size: 12px;
+    color: #333333;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.selection-badge {
+    background-color: #2E9AFE;
+    color: white;
+    border-radius: 50%;
+    min-width: 20px;
+    min-height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Buttons in Headerbar */
+.header-btn {
+    border-radius: 6px;
+    background: transparent;
+    border: none;
+    color: #555555;
+    padding: 6px;
+}
+.header-btn:hover {
+    background-color: #E8E8E8;
+}
+.header-btn.active {
+    background-color: #2E9AFE;
+    color: white;
+}
+.gallery-thumbnail {
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.gallery-thumbnail.icon-folder {
+    color: #FFCC00;
+}
+
+.gallery-thumbnail.icon-pdf {
+    color: #FF3B30;
+}
+
+.gallery-thumbnail.icon-text {
+    color: #8E8E93;
+}
+
+.gallery-thumbnail.icon-image {
+    border-radius: 4px;
+}
+
+/* Fix for gallery layout */
+.gallery-card {
+    min-width: 140px;
+    min-height: 140px;
+}
+
+/* Overlay container to place the blue check badge in corner */
+.gallery-card-overlay {
+    /* Need explicit sizes for overlay to work properly */
+}
+/* Tweak gallery card layout */
+.gallery-card {
+    min-width: 130px;
+    min-height: 140px;
+    padding: 8px;
 }
